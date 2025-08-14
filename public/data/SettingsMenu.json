@@ -1,0 +1,80 @@
+[
+  {
+    "id": "accesscontrol",
+    "title": "Access Control",
+    "items": [
+      {
+        "id": "defineusers",
+        "routeId": "underprogress",
+        "label": "Define Users",
+        "icon": "User"
+      }
+    ]
+  },
+  {
+    "id": "dealsetup",
+    "title": "Deal Setup",
+    "items": [
+      {
+        "id": "dealtype",
+        "routeId": "underprogress",
+        "label": "Deal Type",
+        "icon": "Handshake"
+      }
+    ]
+  },
+  {
+    "id": "commonsetup",
+    "title": "Common Setup",
+    "items": [
+      {
+        "id": "lookups",
+        "routeId": "underprogress",
+        "label": "Lookups",
+        "icon": "Search"
+      },
+      {
+        "id": "statustransition",
+        "routeId": "underprogress",
+        "label": "Status Transition",
+        "icon": "GitBranch"
+      },
+      {
+        "id": "divisions",
+        "routeId": "divisions",
+        "label": "Divisions",
+        "icon": "Layers"
+      }
+    ]
+  },
+  {
+    "id": "configure",
+    "title": "Configure",
+    "items": [
+      {
+        "id": "sections",
+        "routeId": "underprogress",
+        "label": "Sections",
+        "icon": "LayoutGrid"
+      }
+    ]
+  },
+  {
+    "id": "claimsetup",
+    "title": "Claim Setup",
+    "items": [
+      {
+        "id": "claimtypes",
+        "routeId": "underprogress",
+        "label": "Claim Types",
+        "icon": "ListChecks"
+      },
+      {
+        "id": "claimreasons",
+        "routeId": "underprogress",
+        "label": "Claim Reasons",
+        "icon": "HelpCircle"
+      }
+    ]
+  }
+]

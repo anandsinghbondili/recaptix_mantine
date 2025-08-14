@@ -1,0 +1,102 @@
+[
+  {
+    "id": "overview",
+    "title": "Overview",
+    "items": [
+      {
+        "id": "dashboard",
+        "routeId": "dashboard",
+        "label": "Dashboard",
+        "icon": "LayoutDashboard",
+        "icon_react": "IconLayoutDashboard"
+      }
+    ]
+  },
+  {
+    "id": "programs",
+    "title": "Programs & Agreements",
+    "items": [
+      {
+        "id": "billbacks",
+        "routeId": "billbacks",
+        "label": "Billback",
+        "icon": "BadgeDollarSign",
+        "icon_react": "IconBadgeDollarSign"
+      }
+    ]
+  },
+  {
+    "id": "projects",
+    "title": "Deals & Bids",
+    "items": [
+      {
+        "id": "deals",
+        "routeId": "deals",
+        "label": "Deals",
+        "icon": "Handshake",
+        "icon_react": "IconHandshake"
+      },
+      {
+        "id": "bids",
+        "routeId": "underprogress",
+        "label": "Bids",
+        "icon": "Gavel",
+        "icon_react": "IconGavel"
+      }
+    ]
+  },
+  {
+    "id": "operations",
+    "title": "Finance",
+    "items": [
+      {
+        "id": "vendorbillings",
+        "routeId": "underprogress",
+        "label": "Vendor Billings",
+        "icon": "ReceiptText",
+        "icon_react": "IconReceiptText"
+      },
+      {
+        "id": "customerpayments",
+        "routeId": "underprogress",
+        "label": "Customer Payments",
+        "icon": "CreditCard",
+        "icon_react": "IconCreditCard"
+      },
+      {
+        "id": "schedulepayments",
+        "routeId": "underprogress",
+        "label": "Schedule Payments",
+        "icon": "CalendarClock",
+        "icon_react": "IconCalendarClock"
+      }
+    ]
+  },
+  {
+    "id": "reference",
+    "title": "Reference Data",
+    "items": [
+      {
+        "id": "products",
+        "routeId": "underprogress",
+        "label": "Products",
+        "icon": "Package",
+        "icon_react": "IconPackage"
+      },
+      {
+        "id": "itemsummary",
+        "routeId": "underprogress",
+        "label": "Item Summary",
+        "icon": "Boxes",
+        "icon_react": "IconBoxes"
+      },
+      {
+        "id": "claims",
+        "routeId": "underprogress",
+        "label": "Claims",
+        "icon": "ShieldAlert",
+        "icon_react": "IconShieldAlert"
+      }
+    ]
+  }
+]

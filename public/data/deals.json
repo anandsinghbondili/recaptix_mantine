@@ -1,0 +1,16 @@
+[
+  {
+    "dealId": "D001",
+    "partner": "ABC Corp",
+    "program": "Q1 Bonus",
+    "effectiveFrom": "2025-01-01",
+    "status": "Active"
+  },
+  {
+    "dealId": "D002",
+    "partner": "XYZ Ltd",
+    "program": "Rebate Program",
+    "effectiveFrom": "2025-03-01",
+    "status": "Pending"
+  }
+]
